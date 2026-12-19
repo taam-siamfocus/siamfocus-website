@@ -33,49 +33,60 @@ API endpoint ใช้ /api/send-line
 
 <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 <script>
+
 document.getElementById('contactForm').addEventListener('submit', async function (e) {
-  e.preventDefault();
+    e.preventDefault();
 
-  const form = this;
-  const btn = document.getElementById('submitBtn');
-  const status = document.getElementById('formStatus');
+    const form = this;
+    const btn = document.getElementById('submitBtn');
+    const status = document.getElementById('formStatus');
 
-  if (typeof grecaptcha === 'undefined' || !grecaptcha.getResponse()) {
-    status.textContent = 'กรุณายืนยัน CAPTCHA ก่อนส่งข้อมูล';
-    status.style.color = 'red';
-    return;
-  }
+    const captchaToken = grecaptcha.getResponse();
 
-  btn.disabled = true;
-  btn.textContent = 'กำลังส่งข้อมูล...';
-  status.textContent = '';
-
-  try {
-    const response = await fetch('/api/send-line', {
-      method: 'POST',
-      body: new FormData(form),
-      headers: { 'Accept': 'application/json' }
-    });
-
-    const result = await response.json();
-
-    if (!response.ok || !result.status) {
-      throw new Error(result.message || 'ส่งข้อมูลไม่สำเร็จ');
+    if (!captchaToken) {
+        status.textContent = 'กรุณายืนยัน CAPTCHA ก่อนส่งข้อมูล';
+        status.style.color = 'red';
+        return;
     }
 
-    status.textContent = 'ส่งข้อมูลเรียบร้อยแล้ว ขอบคุณที่ติดต่อเรา';
-    status.style.color = 'green';
-    form.reset();
+    btn.disabled = true;
+    btn.textContent = 'กำลังส่งข้อมูล...';
+    status.textContent = '';
 
-  } catch (error) {
-    status.textContent = error.message || 'เกิดข้อผิดพลาด กรุณาลองใหม่';
-    status.style.color = 'red';
-  } finally {
-    if (typeof grecaptcha !== 'undefined') {
-      grecaptcha.reset();
+    // แปลง Form Data เป็น JSON
+    const formData = new FormData(form);
+    const payload = Object.fromEntries(formData.entries());
+
+    try {
+        const response = await fetch('/api/send-line', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+            },
+            body: JSON.stringify(payload)
+        });
+
+        const result = await response.json();
+
+        if (!response.ok || !result.status) {
+            throw new Error(result.message || 'ส่งข้อมูลไม่สำเร็จ');
+        }
+
+        status.textContent = 'ส่งข้อมูลเรียบร้อยแล้ว ขอบคุณที่ติดต่อเรา';
+        status.style.color = 'green';
+
+        form.reset();
+
+    } catch (error) {
+        status.textContent = error.message;
+        status.style.color = 'red';
+
+    } finally {
+        grecaptcha.reset();
+        btn.disabled = false;
+        btn.textContent = 'ส่งข้อมูล';
     }
-    btn.disabled = false;
-    btn.textContent = 'ส่งข้อมูล';
-  }
 });
+
 </script>
