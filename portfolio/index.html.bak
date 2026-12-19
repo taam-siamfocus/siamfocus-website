@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ผลงานเว็บไซต์ | Portfolio | SiamFocus</title>
+<meta name="description" content="ผลงานเว็บไซต์ของ SiamFocus และพื้นที่สำหรับแสดงโครงการจริง">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="author" content="SiamFocus">
+<link rel="canonical" href="https://siamfocus.vercel.app/portfolio/">
+<meta property="og:title" content="ผลงานเว็บไซต์ | Portfolio | SiamFocus">
+<meta property="og:description" content="ผลงานเว็บไซต์ของ SiamFocus และพื้นที่สำหรับแสดงโครงการจริง">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://siamfocus.vercel.app/portfolio/">
+<meta property="og:image" content="https://siamfocus.vercel.app/assets/images/siamfocus-seo-agency.webp">
+<meta property="og:site_name" content="SiamFocus">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ผลงานเว็บไซต์ | Portfolio | SiamFocus">
+<meta name="twitter:description" content="ผลงานเว็บไซต์ของ SiamFocus และพื้นที่สำหรับแสดงโครงการจริง">
+<meta name="twitter:image" content="https://siamfocus.vercel.app/assets/images/siamfocus-seo-agency.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://siamfocus.vercel.app/assets/css/style.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://siamfocus.vercel.app/#organization",
+      "name": "SiamFocus",
+      "url": "https://siamfocus.vercel.app/",
+      "email": "admin@siamfocus.com",
+      "telephone": "+66615837888",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://siamfocus.vercel.app/assets/images/siamfocus-seo-agency.webp"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://siamfocus.vercel.app/#website",
+      "name": "SiamFocus",
+      "url": "https://siamfocus.vercel.app/",
+      "publisher": {
+        "@id": "https://siamfocus.vercel.app/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://siamfocus.vercel.app/portfolio/#webpage",
+      "url": "https://siamfocus.vercel.app/portfolio/",
+      "name": "ผลงานเว็บไซต์ | Portfolio | SiamFocus",
+      "description": "ผลงานเว็บไซต์ของ SiamFocus และพื้นที่สำหรับแสดงโครงการจริง",
+      "isPartOf": {
+        "@id": "https://siamfocus.vercel.app/#website"
+      }
+    }
+  ]
+}</script>
+
+<!-- Favicons-->
+<link rel="icon" type="image/png" href="https://siamfocus.vercel.app/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="https://siamfocus.vercel.app/favicon.svg" />
+<link rel="shortcut icon" href="https://siamfocus.vercel.app/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="https://siamfocus.vercel.app/apple-touch-icon.png" />
+
+</head>
+<body>
+<a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
+<header class="site-header" data-header>
+  <div class="container header-inner">
+    <a class="brand" href="https://siamfocus.vercel.app/" aria-label="SiamFocus หน้าแรก">
+      <img src="https://siamfocus.vercel.app/assets/images/siamfocus-seo-agency-white.png" width="256" height="60" alt="SEO Agency Thailand | รับทำ SEO AEO เพิ่มยอดขาย | SiamFocus" onerror="this.style.display='none';this.nextElementSibling.hidden=false">
+      <span class="brand-fallback" hidden>Siam<span>Focus</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="เปิดเมนู">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="primary-nav" class="primary-nav" aria-label="เมนูหลัก">
+      <a class="nav-link " href="https://siamfocus.vercel.app/" title="รับทำ SEO AEO">หน้าแรก</a>
+<a class="nav-link " href="https://siamfocus.vercel.app/services/">บริการ</a>
+<a class="nav-link is-active" href="https://siamfocus.vercel.app/portfolio/">ผลงาน</a>
+<a class="nav-link " href="https://siamfocus.vercel.app/about/">เกี่ยวกับเรา</a>
+<a class="nav-link " href="https://siamfocus.vercel.app/seo/">SEO</a>
+<a class="nav-link " href="https://siamfocus.vercel.app/aeo/">AEO</a>
+<a class="nav-link " href="https://siamfocus.vercel.app/faq/">FAQ</a>
+<a class="nav-link " href="https://siamfocus.vercel.app/contact/">ติดต่อเรา</a>
+      <a class="btn btn-small btn-primary nav-cta" href="https://page.line.me/kwf1081y?openQrModal=true" title="SiAMFOCUS LINE Official" target="_blank">👉 พูดคุยผ่านไลน์&nbsp;</i></a>
+    </nav>
+  </div>
+  
+  
+  
+  
+  
+  
+  
+</header>
+<div class="scroll-progress" data-scroll-progress></div>
+<main id="main-content">
+<nav class="breadcrumb container" aria-label="Breadcrumb"><a href="https://siamfocus.vercel.app/">หน้าแรก</a> / <span>ผลงาน</span></nav>
+<section class="page-hero"><div class="container"><span class="eyebrow">Portfolio</span><h1>ผลงานของ SiamFocus</h1><p>พื้นที่สำหรับรวบรวมผลงานจริงของ SiamFocus โดยรายการด้านล่างเป็น Mockup Placeholder จนกว่าจะมีข้อมูลและภาพโครงการจริง</p></div></section>
+<section class="section"><div class="container"><div class="portfolio-grid"><article class="project reveal">
+      <!-- REPLACE WITH REAL PROJECT IMAGE -->
+      <a href="https://www.siamfocus.com/seo-portfolio-skyglassaluminium.php" target="_blank" title="ผลงานรับทำ SEO">
+	  <img src="https://www.siamfocus.com/seo-portfolio/seo-portfolio-skyglassaluminium.webp" alt="ผลงานรับทำ SEO" class="img-fluid">
+	  </a>
+      <div class="project-body"><h2>skyglassaluminium.com</h2><p>เว็บไซต์งานบริการ</p><span class="tag">SEO + GOOGLE ADS</span><div class="actions"><a class="btn btn-outline" href="https://siamfocus.vercel.app/contact/">สอบถามบริการ</a></div></div>
+    </article><article class="project reveal">
+	
+      <!-- REPLACE WITH REAL PROJECT IMAGE -->
+      <a href="https://www.siamfocus.com/seo-portfolio-tonsai.php" target="_blank" title="ผลงานรับทำ SEO">
+	  <img src="https://www.siamfocus.com/seo-portfolio/seo-portfolio-tonsai.webp" alt="ผลงานรับทำ SEO" class="img-fluid">
+	  </a>
+      <div class="project-body"><h2>สวนต้นไทร.com</h2><p>รับติดตั้งกระจกและอลูมิเนียม</p><span class="tag">SEO + GOOGLE ADS</span><div class="actions"><a class="btn btn-outline" href="https://siamfocus.vercel.app/contact/">สอบถามบริการ</a></div></div>
+    </article><article class="project reveal">
+	
+      <!-- REPLACE WITH REAL PROJECT IMAGE -->
+      <a href="https://www.siamfocus.com/" target="_blank" title="ผลงานรับทำ SEO">
+	  <img src="https://www.siamfocus.com/seo-portfolio/seo-portfolio-siamfocus.webp" alt="ผลงานรับทำ SEO" class="img-fluid">
+	  </a>
+
+      <div class="project-body"><h2>SiAMFOCUS.com</h2><p>รับดูแลเว็บ รับทำเว็บ</p><span class="tag">SEO + GOOGLE ADS</span><div class="actions"><a class="btn btn-outline" href="https://siamfocus.vercel.app/contact/">สอบถามบริการ</a></div></div>
+    </article><article class="project reveal">
+	
+      <!-- REPLACE WITH REAL PROJECT IMAGE -->
+      <a href="https://www.siamfocus.com/seo-portfolio-kingbank.php" target="_blank" title="ผลงานรับทำ SEO">
+	  <img src="https://www.siamfocus.com/seo-portfolio/seo-portfolio-kingbank.webp" alt="ผลงานรับทำ SEO" class="img-fluid">
+	  </a>
+      <div class="project-body"><h2>ราชาธนบัตรไทย.coom</h2><p>รับซื้อขายธนบัตร ของสะสม</p><span class="tag">SEO + GOOGLE ADS</span><div class="actions"><a class="btn btn-outline" href="https://siamfocus.vercel.app/contact/">สอบถามบริการ</a></div></div>
+    </article><article class="project reveal">
+	
+      <!-- REPLACE WITH REAL PROJECT IMAGE -->
+      <a href="https://www.siamfocus.com/seo-portfolio-rlcrayong.php" target="_blank" title="ผลงานรับทำ SEO">
+	  <img src="https://www.siamfocus.com/seo-portfolio/seo-portfolio-rlcrayong.webp" alt="ผลงานรับทำ SEO" class="img-fluid">
+	  </a>
+      <div class="project-body"><h2>RLCrayonng.com</h2><p>บริการรถให้เช่า</p><span class="tag">LOCAL SEO</span><div class="actions"><a class="btn btn-outline" href="https://siamfocus.vercel.app/contact/">สอบถามบริการ</a></div></div>
+    </article><article class="project reveal">
+      <!-- REPLACE WITH REAL PROJECT IMAGE -->
+      <a href="https://www.siamfocus.com/seo-portfolio-smilewatsadupan.php" target="_blank" title="ผลงานรับทำ SEO">
+	  <img src="https://www.siamfocus.com/seo-portfolio/seo-portfolio-smilewatsadupan.webp" alt="ผลงานรับทำ SEO" class="img-fluid">
+	  </a>
+      <div class="project-body"><h2>smilewatsadupan.com</h2><p>จำหน่ายอิฐบล็อก</p><span class="tag">SEO + GOOGLE ADS</span><div class="actions"><a class="btn btn-outline" href="https://siamfocus.vercel.app/contact/">สอบถามบริการ</a></div></div>
+    </article><article class="project reveal">
+	
+	
+      <!-- REPLACE WITH REAL PROJECT IMAGE -->
+      <a href="https://www.siamfocus.com/seo-portfolio-rayongcurtain.php" target="_blank" title="ผลงานรับทำ SEO">
+	  <img src="https://www.siamfocus.com/seo-portfolio/seo-portfolio-thaiproperty99.webp" alt="ผลงานรับทำ SEO" class="img-fluid">
+	  </a>
+      <div class="project-body"><h2>thaiproperty99.com</h2><p>รับบริหารโครงการอสังหา</p><span class="tag">LOCAL SEO</span><div class="actions"><a class="btn btn-outline" href="https://siamfocus.vercel.app/contact/">สอบถามบริการ</a></div></div>
+    </article><article class="project reveal">
+	
+      <!-- REPLACE WITH REAL PROJECT IMAGE -->
+      <a href="https://www.siamfocus.com/seo-portfolio-sornchaialuminium.php" target="_blank" title="ผลงานรับทำ SEO">
+	  <img src="https://www.siamfocus.com/seo-portfolio/seo-portfolio-sornchaialuminium.webp" alt="ผลงานรับทำ SEO" class="img-fluid">
+	  </a>
+      <div class="project-body"><h2>ศรชัยอลูมิเนียม.com</h2><p>รับติดตั้งกระจกและอลูมิเนียม</p><span class="tag">SEO + GOOGLE ADS</span><div class="actions"><a class="btn btn-outline" href="https://siamfocus.vercel.app/contact/">สอบถามบริการ</a></div></div>
+    </article><article class="project reveal">
+      <!-- REPLACE WITH REAL PROJECT IMAGE -->
+      <a href="https://www.siamfocus.com/seo-portfolio-thaimobilecontainer.php" target="_blank" title="ผลงานรับทำ SEO">
+	  <img src="https://www.siamfocus.com/seo-portfolio/seo-portfolio-thaimobilecontainer.webp" alt="ผลงานรับทำ SEO" class="img-fluid">
+	  </a>
+      <div class="project-body"><h2>thaimobilecontainer.com</h2><p>บ้านน็อคดาวน์</p><span class="tag">SEO</span><div class="actions"><a class="btn btn-outline" href="https://siamfocus.vercel.app/contact/">สอบถามบริการ</a></div></div>
+    </article>
+	
+</div></div></section>
+<section class="cta"><div class="container cta-inner"><div><h2>มีเว็บไซต์ที่อยากให้เราช่วย?</h2><p>คุยเรื่องเป้าหมายและขอบเขตงานได้โดยตรง</p></div><a class="btn btn-primary" href="https://siamfocus.vercel.app/contact/">ปรึกษาเรา</a></div></section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand footer-brand" href="https://siamfocus.vercel.app/">
+        <img src="https://siamfocus.vercel.app/assets/images/siamfocus-seo-agency-black.png" width="256" height="60" alt="SEO Agency Thailand | รับทำ SEO AEO เพิ่มยอดขาย | SiamFocus" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.hidden=false">
+        <span class="brand-fallback" hidden>Siam<span>Focus</span></span>
+      </a>
+      <p>SEO Agency / Web Agency สำหรับธุรกิจที่ต้องการสร้างตัวตนบนโลกออนไลน์ด้วยเว็บไซต์ SEO AEO และ Digital Marketing</p>
+    </div>
+    <div><h2>บริการ</h2><ul>
+      <li><a href="https://siamfocus.vercel.app/services/seo/">รับทำ SEO</a></li>
+      <li><a href="https://siamfocus.vercel.app/services/website/">รับทำเว็บไซต์</a></li>
+      <li><a href="https://siamfocus.vercel.app/services/software/">รับพัฒนาโปรแกรม</a></li>
+      <li><a href="https://siamfocus.vercel.app/services/ecommerce/">รับทำเว็บไซต์ขายของ</a></li>
+      <li><a href="https://siamfocus.vercel.app/services/google-ads/">Google Ads</a></li>
+      <li><a href="https://siamfocus.vercel.app/services/facebook-ads/">Facebook Ads</a></li>
+      <li><a href="https://siamfocus.vercel.app/services/google-maps/">Google Maps</a></li>
+    </ul></div>
+    <div><h2>บริษัท</h2><ul>
+      <li><a href="https://siamfocus.vercel.app/about/">เกี่ยวกับเรา</a></li>
+      <li><a href="https://siamfocus.vercel.app/portfolio/">ผลงาน</a></li>
+      <li><a href="https://siamfocus.vercel.app/faq/">FAQ</a></li>
+      <li><a href="https://siamfocus.vercel.app/contact/">ติดต่อเรา</a></li>
+    </ul></div>
+    <div><h2>ติดต่อ</h2>
+      <p><a href="tel:0615837888">061-583-7888</a><br><a href="mailto:admin@siamfocus.com">admin@siamfocus.com</a></p>
+    </div>
+  </div>
+  <div class="container footer-bottom"><span>© <span data-current-year></span> SiamFocus. All Rights Reserved.</span><span><a href="https://www.siamfocus.com/seo-onpage.php" title="รับทำ SEO" target="_blank">SEO</a> • <a href="https://www.siamfocus.com/aeo.htm" title="รับทำ AEO" target="_blank">AEO</a> • <a href="https://www.siamfocus.com/web-programming.php" title="รับทำเว็บ" target="_blank">Website</a> • <a href="https://www.siamfocus.com/seo/276.html" title="รับลงโฆษณาออนไลน์" target="_blank">Digital Marketing</a></span></div>
+</footer>
+<a class="back-top" href="#main-content" data-back-top aria-label="กลับขึ้นด้านบน">↑</a>
+<script src="https://siamfocus.vercel.app/assets/js/main.js" defer></script>
+</body>
+</html>
