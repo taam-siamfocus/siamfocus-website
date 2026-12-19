@@ -1,0 +1,81 @@
+<!--
+นำส่วนนี้ไปแทนฟอร์มเดิม หรือคัดลอกเฉพาะ <form> และ <script> ไปผสานกับหน้า Contact
+ใส่ Google reCAPTCHA SITE KEY จริงใน data-sitekey
+API endpoint ใช้ /api/send-line
+-->
+
+<form class="form-grid" id="contactForm">
+  <div class="field">
+    <label for="name">ชื่อ</label>
+    <input id="name" name="name" autocomplete="name" maxlength="120" required>
+  </div>
+
+  <div class="field">
+    <label for="email">อีเมล</label>
+    <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+  </div>
+
+  <div class="field full">
+    <label for="message">รายละเอียด</label>
+    <textarea id="message" name="message" maxlength="5000"
+      placeholder="เล่าโจทย์เว็บไซต์ SEO หรือการตลาดออนไลน์ของคุณ" required></textarea>
+  </div>
+
+  <div class="field full">
+    <div class="g-recaptcha" data-sitekey="ใส่_RECAPTCHA_SITE_KEY"></div>
+  </div>
+
+  <div class="field full">
+    <button class="btn btn-primary" type="submit" id="submitBtn">ส่งข้อมูล</button>
+    <p id="formStatus" role="status" aria-live="polite"></p>
+  </div>
+</form>
+
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script>
+document.getElementById('contactForm').addEventListener('submit', async function (e) {
+  e.preventDefault();
+
+  const form = this;
+  const btn = document.getElementById('submitBtn');
+  const status = document.getElementById('formStatus');
+
+  if (typeof grecaptcha === 'undefined' || !grecaptcha.getResponse()) {
+    status.textContent = 'กรุณายืนยัน CAPTCHA ก่อนส่งข้อมูล';
+    status.style.color = 'red';
+    return;
+  }
+
+  btn.disabled = true;
+  btn.textContent = 'กำลังส่งข้อมูล...';
+  status.textContent = '';
+
+  try {
+    const response = await fetch('/api/send-line', {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    });
+
+    const result = await response.json();
+
+    if (!response.ok || !result.status) {
+      throw new Error(result.message || 'ส่งข้อมูลไม่สำเร็จ');
+    }
+
+    status.textContent = 'ส่งข้อมูลเรียบร้อยแล้ว ขอบคุณที่ติดต่อเรา';
+    status.style.color = 'green';
+    form.reset();
+
+  } catch (error) {
+    status.textContent = error.message || 'เกิดข้อผิดพลาด กรุณาลองใหม่';
+    status.style.color = 'red';
+  } finally {
+    if (typeof grecaptcha !== 'undefined') {
+      grecaptcha.reset();
+    }
+    btn.disabled = false;
+    btn.textContent = 'ส่งข้อมูล';
+  }
+});
+</script>
